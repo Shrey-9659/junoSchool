@@ -1,0 +1,43 @@
+.footer{
+    background-color: #1a1a1a;
+    color: #e5e5e5;
+    padding: 2rem 0;
+    margin-top: auto;
+}
+.footer-content{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.footer-left{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-text{
+    margin: 0;
+    font-size: 0.9rem;
+    color: #b3b3b3;
+}
+.footer-year{
+    margin: 0;
+    font-size: 0.8rem;
+    color: #888;
+}
+.footer-links{
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+.footer-link{
+    margin: 0 0.4rem 0 0;
+}
+.footer-links:hover{
+    color: #667ee6
+}
